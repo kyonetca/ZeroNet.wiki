@@ -1,3 +1,1 @@
-Welcome to the ZeroNet wiki!
-
-Zeronet for Human Rights, International solidarity, and decentralized planetary defence.
+Welcome to the Zeronet for Human Rights, International solidarity, and Decentralized Planetary Defence.
