@@ -2,3 +2,6 @@ With open maps, and a logging system that it does not where you are but the site
 
 
 it will create a map with year calendar, you can create user and mark things about your location for travel and tourism, or even up to date info on last or log of natural disasters.
+
+
+also ways to get info that would be censored to the site if nessessary.
